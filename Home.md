@@ -9,3 +9,5 @@ This code sample is written with Swift on Xcode 8.2.1 targeting on iOS 10.2
 # Installation
 Open Acronym.xcworkspace after download
 # ScreenShots:
+![Search Input](https://github.com/jacky999/AcronymSearch/wiki/images/Search_input.png)|height="48|width=24
+
