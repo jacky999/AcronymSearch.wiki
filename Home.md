@@ -5,7 +5,7 @@ This iOS App is used for search Acronym or initialism.
 * Networking: AFNetworking 2.0 from https://github.com/AFNetworking/AFNetworking
 * Wait Indicator: MBProgressHUD from https://github.com/jdg/MBProgressHUD 
 # Environments
-This code sample is written with Swift 2 on Xcode 8.2.1 targeting on iOS 10.2 
+This code sample is written with Swift 3 on Xcode 8.2.1 targeting on iOS 10.2 
 # Installation
 Open Acronym.xcworkspace after download
 # Screenshots
